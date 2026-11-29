@@ -8,3 +8,5 @@ from django.apps import AppConfig
 class DjangoPimExportToMagentoApiConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "django_pim_export_to_magento_api"
+    verbose_name = "PIM Export to Magento"
+    is_volkanos = True
